@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CineApp</string>
+    <string name="nav_filmes">Filmes</string>
+    <string name="nav_pipoca">Pipoca</string>
+    <string name="nav_perfil">Perfil</string>
+</resources>
